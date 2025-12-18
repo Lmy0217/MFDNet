@@ -1,0 +1,1 @@
+# MFDNet: Multi-IMU Fusion and Dual-constraint Network for Freehand 3D Ultrasound Reconstruction
